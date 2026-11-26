@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+form {
+    width: 280px;
+}
+
+form label {
+    display: block;
+    margin-top: 8px;
+}
+
+form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px;
+    border: 1px solid #999;
+}
+
+form input.error {
+    border: 2px solid red;
+    background-color: #ffe5e5;
+}
+
+button {
+    margin-top: 12px;
+    padding: 6px 15px;
+    cursor: pointer;
+}
+
+#message {
+    color: #b00000;
+}
+
+#color {
+    width: 280px;
+    height: 30px;
+    display: block;
+    margin: 8px 0;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td {
+    width: 45px;
+    height: 35px;
+    border: 1px solid black;
+    text-align: center;
+    user-select: none;
+}
+
+#cell2 {
+    cursor: pointer;
+}

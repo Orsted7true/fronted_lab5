@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сокуренко Б. В., ІП-41, ЛР №5, варіант 2</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Лабораторна робота №5</h1>
+    <h2>Завдання 1. Перевірка даних</h2>
+    <form id="dataForm" novalidate>
+        <label for="name">ПІБ</label>
+        <input type="text" id="name" placeholder="Сокуренко Б.В.">
+
+        <label for="group">Група</label>
+        <input type="text" id="group" placeholder="ІП-41">
+
+        <label for="phone">Телефон</label>
+        <input type="text" id="phone" placeholder="(099)-123-45-67">
+
+        <label for="card">ID-card</label>
+        <input type="text" id="card" placeholder="АА №123456">
+
+        <label for="faculty">Факультет</label>
+        <input type="text" id="faculty" placeholder="ФІОТ">
+
+        <button type="submit">Перевірити</button>
+    </form>
+    <p id="message" aria-live="polite"></p>
+
+    <h2>Завдання 2. Зміна кольору клітинок</h2>
+    <label for="color">Оберіть колір:</label>
+    <input type="color" id="color" value="#ff0000">
+    <table id="numberTable">
+        <tbody>
+            <tr><td>1</td><td id="cell2">2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
+            <tr><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+            <tr><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr>
+            <tr><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr>
+            <tr><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr>
+            <tr><td>31</td><td>32</td><td>33</td><td>34</td><td>35</td><td>36</td></tr>
+        </tbody>
+    </table>
+</body>
+</html>
